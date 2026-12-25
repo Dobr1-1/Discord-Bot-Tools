@@ -3,6 +3,12 @@
 
 Windows-приложение для мониторинга собственных Discord-ботов и статического анализа Python-исходников.
 
+## Скачать установщик
+
+[**DiscordBotTools-Setup.exe**](https://github.com/Dobr1-1/Discord-Bot-Tools/releases/download/v1.5.0/DiscordBotTools-Setup.exe)
+
+Установщик из опубликованного релиза v1.5.0 доступен по прямой ссылке выше. Новые версии будут публиковаться отдельно в GitHub Releases.
+
 ## Что есть в первой версии
 
 - Главное меню с профилем Discord, карточкой сообщества и сводкой мониторинга.
@@ -82,7 +88,7 @@ git push origin v1.4.0
 2. Установи Inno Setup 6: https://jrsoftware.org/isinfo.php
 3. Распакуй комплект в отдельную папку.
 4. Запусти `build_windows.bat`.
-5. Готовый установщик появится в `dist\DiscordBotTools-Setup.exe`.
+5. Готовый установщик появится в `dist\\DiscordBotTools-Setup.exe`.
 
 В текущем комплекте приложен сценарий локальной сборки и GitHub Actions workflow. Сам Windows `.exe` должен быть собран на Windows-машине или GitHub Actions; сборочная среда этого сеанса — Linux.
 
